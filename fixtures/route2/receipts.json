@@ -1,0 +1,38 @@
+[
+  {
+    "request": "S11-crest-fine",
+    "trip": "S11",
+    "channel": "gate-fine",
+    "status": "delivered",
+    "records": [
+      {
+        "segment": "crest",
+        "exit": [
+          10.2,
+          10.2
+        ],
+        "confirmed": true
+      }
+    ]
+  },
+  {
+    "request": "S12-net",
+    "trip": "S12",
+    "channel": "battery-net-repeat",
+    "status": "delivered",
+    "records": [
+      {
+        "boot": 12,
+        "span": [
+          2,
+          22
+        ],
+        "packNet": -29,
+        "aux": [
+          1,
+          2
+        ]
+      }
+    ]
+  }
+]

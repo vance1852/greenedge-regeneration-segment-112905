@@ -1,0 +1,401 @@
+{
+  "routes": {
+    "S": [
+      "crest",
+      "tunnel",
+      "yard"
+    ]
+  },
+  "trips": [
+    {
+      "id": "S10",
+      "boot": 10,
+      "route": "S",
+      "direction": "out",
+      "load": "full",
+      "setup": "v2"
+    },
+    {
+      "id": "S11",
+      "boot": 11,
+      "route": "S",
+      "direction": "out",
+      "load": "full",
+      "setup": "v2"
+    },
+    {
+      "id": "S12",
+      "boot": 12,
+      "route": "S",
+      "direction": "out",
+      "load": "half",
+      "setup": "v2"
+    },
+    {
+      "id": "S13",
+      "boot": 13,
+      "route": "S",
+      "direction": "back",
+      "load": "full",
+      "setup": "v2"
+    },
+    {
+      "id": "S14",
+      "boot": 14,
+      "route": "S",
+      "direction": "out",
+      "load": "full",
+      "setup": "v3"
+    }
+  ],
+  "power": [
+    {
+      "trip": "S10",
+      "boot": 10,
+      "seq": 1,
+      "span": [
+        2,
+        10
+      ],
+      "power": -5
+    },
+    {
+      "trip": "S10",
+      "boot": 10,
+      "seq": 2,
+      "span": [
+        10,
+        16
+      ],
+      "power": -3
+    },
+    {
+      "trip": "S10",
+      "boot": 10,
+      "seq": 3,
+      "span": [
+        16,
+        22
+      ],
+      "power": 1
+    },
+    {
+      "trip": "S11",
+      "boot": 11,
+      "seq": 1,
+      "span": [
+        2,
+        12
+      ],
+      "power": -4
+    },
+    {
+      "trip": "S11",
+      "boot": 11,
+      "seq": 2,
+      "span": [
+        12,
+        16
+      ],
+      "power": -2
+    },
+    {
+      "trip": "S11",
+      "boot": 11,
+      "seq": 3,
+      "span": [
+        16,
+        25
+      ],
+      "power": 0.5
+    },
+    {
+      "trip": "S11",
+      "boot": 9,
+      "seq": 1,
+      "span": [
+        2,
+        10
+      ],
+      "power": -9
+    },
+    {
+      "trip": "S12",
+      "boot": 12,
+      "seq": 1,
+      "span": [
+        2,
+        10
+      ],
+      "power": -3
+    },
+    {
+      "trip": "S12",
+      "boot": 12,
+      "seq": 2,
+      "span": [
+        10,
+        16
+      ],
+      "power": -2
+    },
+    {
+      "trip": "S12",
+      "boot": 12,
+      "seq": 3,
+      "span": [
+        16,
+        22
+      ],
+      "power": 1
+    },
+    {
+      "trip": "S13",
+      "boot": 13,
+      "seq": 1,
+      "span": [
+        12,
+        20
+      ],
+      "power": -2
+    },
+    {
+      "trip": "S13",
+      "boot": 13,
+      "seq": 2,
+      "span": [
+        20,
+        24
+      ],
+      "power": 2
+    }
+  ],
+  "gates": [
+    {
+      "trip": "S10",
+      "segment": "crest",
+      "exit": [
+        10,
+        10
+      ]
+    },
+    {
+      "trip": "S10",
+      "segment": "tunnel",
+      "entry": [
+        10,
+        10
+      ]
+    },
+    {
+      "trip": "S10",
+      "segment": "tunnel",
+      "exit": [
+        16,
+        16
+      ]
+    },
+    {
+      "trip": "S10",
+      "segment": "yard",
+      "entry": [
+        16,
+        16
+      ]
+    },
+    {
+      "trip": "S11",
+      "segment": "crest",
+      "exit": [
+        10,
+        10.4
+      ]
+    },
+    {
+      "trip": "S11",
+      "segment": "tunnel",
+      "entry": [
+        10,
+        10.4
+      ]
+    },
+    {
+      "trip": "S11",
+      "segment": "tunnel",
+      "exit": [
+        16,
+        16
+      ]
+    },
+    {
+      "trip": "S11",
+      "segment": "yard",
+      "entry": [
+        16,
+        16
+      ]
+    },
+    {
+      "trip": "S12",
+      "segment": "crest",
+      "exit": [
+        10,
+        10
+      ]
+    },
+    {
+      "trip": "S12",
+      "segment": "tunnel",
+      "entry": [
+        10,
+        10
+      ]
+    },
+    {
+      "trip": "S12",
+      "segment": "tunnel",
+      "exit": [
+        16,
+        16
+      ]
+    },
+    {
+      "trip": "S12",
+      "segment": "yard",
+      "entry": [
+        16,
+        16
+      ]
+    },
+    {
+      "trip": "S13",
+      "segment": "yard",
+      "exit": [
+        20,
+        20
+      ]
+    },
+    {
+      "trip": "S13",
+      "segment": "tunnel",
+      "entry": [
+        20,
+        20
+      ]
+    },
+    {
+      "trip": "S13",
+      "segment": "tunnel",
+      "exit": [
+        12,
+        12
+      ]
+    },
+    {
+      "trip": "S13",
+      "segment": "crest",
+      "entry": [
+        12,
+        12
+      ]
+    },
+    {
+      "trip": "S14",
+      "segment": "crest",
+      "exit": [
+        10,
+        10
+      ]
+    },
+    {
+      "trip": "S14",
+      "segment": "tunnel",
+      "entry": [
+        10,
+        10
+      ]
+    },
+    {
+      "trip": "S14",
+      "segment": "tunnel",
+      "exit": [
+        16,
+        16
+      ]
+    },
+    {
+      "trip": "S14",
+      "segment": "yard",
+      "entry": [
+        16,
+        16
+      ]
+    }
+  ],
+  "meter": [
+    {
+      "trip": "S10",
+      "boot": 10,
+      "span": [
+        2,
+        22
+      ],
+      "packNet": -50,
+      "aux": [
+        1,
+        3
+      ]
+    },
+    {
+      "trip": "S11",
+      "boot": 11,
+      "span": [
+        2,
+        25
+      ],
+      "packNet": -42,
+      "aux": [
+        1,
+        2
+      ]
+    },
+    {
+      "trip": "S13",
+      "boot": 13,
+      "span": [
+        12,
+        24
+      ],
+      "packNet": -6,
+      "aux": [
+        2,
+        2
+      ]
+    }
+  ],
+  "requests": {
+    "max": 1,
+    "choices": [
+      "gate-fine",
+      "battery-net-repeat"
+    ]
+  },
+  "late": [],
+  "signed": [
+    {
+      "trip": "S10",
+      "segment": "crest",
+      "recovered": [
+        40,
+        40
+      ],
+      "id": "S10-CREST"
+    }
+  ],
+  "telemetryAccuracy": {
+    "spanConvention": "half-open",
+    "powerMeaning": "piecewise-constant average, negative regen",
+    "meterScope": "total only",
+    "comparison": "same route, direction, load and setup"
+  }
+}
